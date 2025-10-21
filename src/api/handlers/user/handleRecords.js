@@ -7,12 +7,12 @@ import {
     createNewRecordInDB,
     updateRecordInDB,
     deleteRecordFromDB
-} from '../../api/lib/database';
+} from '../../lib/database';
 import {
     createCfDnsRecord,
     updateCfDnsRecord,
     deleteCfDnsRecord
-} from '../../api/lib/cloudflare';
+} from '../../lib/cloudflare';
 
 // 简化的响应助手函数
 const jsonResponse = (data, status = 200) => new Response(JSON.stringify(data), {

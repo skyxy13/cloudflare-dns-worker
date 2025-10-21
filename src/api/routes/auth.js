@@ -2,7 +2,7 @@
 
 import { Router } from 'itty-router';
 // 导入处理函数 (我们将在下一步创建这些文件)
-import { handleLogin, handleRegister, handleLogout, handleForgotPassword } from '../handlers/handleAuth';
+import { handleLogin, handleRegister, handleLogout, handleForgotPassword } from '../../lib/handleAuth';
 
 const router = Router({ base: '/api/auth' });
 

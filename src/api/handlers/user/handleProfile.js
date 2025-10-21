@@ -1,6 +1,6 @@
 // src/handlers/user/handleProfile.js
 
-import { findUserById } from '../../api/lib/database';
+import { findUserById } from '../../lib/database';
 
 // 简化的响应助手函数
 const jsonResponse = (data, status = 200) => new Response(JSON.stringify(data), {

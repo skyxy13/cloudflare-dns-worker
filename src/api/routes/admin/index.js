@@ -4,7 +4,7 @@ import { Router } from 'itty-router';
 import { usersRouter } from './users';
 import { domainsRouter } from './domains';
 import { settingsRouter } from './settings';
-import { isAuthenticated, isAdmin } from '../../api/lib/middleware'; // 引入中间件
+import { isAuthenticated, isAdmin } from '../../lib/middleware'; // 引入中间件
 
 const router = Router({ base: '/api/admin' });
 
