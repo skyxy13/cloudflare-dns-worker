@@ -1,7 +1,7 @@
 // src/routes/admin/users.js
 
 import { Router } from 'itty-router';
-import { getAllUsers, getUserById, updateUser, deleteUser } from '../../handlers/admin/handleUsers';
+import { getAllUsers, getUserById, updateUser, deleteUser } from './handleUsers';
 
 const router = Router({ base: '/api/admin/users' });
 
